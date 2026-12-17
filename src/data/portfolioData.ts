@@ -71,7 +71,7 @@ export const portfolioContent: Record<
     role: 'Développeur Web Fullstack Junior',
     heroTitle: 'Je conçois des applications web complètes, fiables et responsives.',
     heroSubtitle:
-      'De l’interface utilisateur responsive jusqu’aux bases de données relationnelles, APIs et paiements en ligne. Je développe des solutions web structurées en JavaScript, React, Astro, Node.js, PostgreSQL et Supabase.',
+      'De l’interface utilisateur responsive jusqu’aux bases de données relationnelles, APIs et paiements en ligne. Je développe des solutions web structurées en JavaScript, React, Astro, Node.js, PostgreSQL, MySQL et Supabase.',
     ctaProjects: 'Voir mes projets',
     ctaContact: 'Me contacter',
     nav: {
@@ -117,15 +117,15 @@ export const portfolioContent: Record<
     skills: [
       {
         category: 'Frontend & UI',
-        items: ['HTML5', 'CSS3', 'Tailwind CSS', 'JavaScript (ES6+)', 'React', 'Astro'],
+        items: ['HTML5', 'CSS3', 'Tailwind CSS', 'JavaScript (ES6+)', 'React', 'Astro', 'Vite'],
       },
       {
         category: 'Backend & Bases de données',
-        items: ['Node.js', 'API REST', 'SSR', 'SQL', 'PostgreSQL', 'Supabase Auth'],
+        items: ['Node.js', 'Express', 'API REST', 'SSR', 'SQL', 'PostgreSQL', 'MySQL / TiDB Cloud', 'JWT', 'Supabase Auth'],
       },
       {
         category: 'Intégrations & Déploiement',
-        items: ['Stripe Checkout', 'Brevo', 'Retell.ai', 'Git & GitHub', 'Vercel', 'Netlify'],
+        items: ['Stripe Checkout & Webhooks', 'Brevo', 'Retell.ai', 'Git & GitHub', 'pnpm', 'Vercel', 'Netlify'],
       },
     ],
     projects: [
@@ -158,16 +158,16 @@ export const portfolioContent: Record<
         repoUrl: 'https://github.com/cyrille514/nacimientos-app',
       },
       {
-        title: 'Venta de Billetes — Réservation & Dashboard Opérateur',
-        badge: 'Fullstack • React & Node.js',
+        title: 'Venta de Billetes — Billetterie & Dashboard Opérateur',
+        badge: 'Fullstack • React, Express & MySQL',
         description:
-          'Application web de réservation de billets (train et bus) avec recherche de trajets, parcours de paiement en plusieurs étapes, impression de billet et tableau de bord opérateur avec suivi des remboursements.',
+          'Application fullstack de réservation de billets (train et bus) avec recherche de trajets, parcours en plusieurs étapes, impression de billet, paiements Stripe, webhooks et tableau de bord opérateur avec remboursements.',
         highlights: [
-          'Parcours complet en 3 étapes : sélection du trajet, infos passager/paiement et billet imprimable',
-          'Tableau de bord opérateur avec KPIs (revenus nets, billets vendus, remboursements, train vs bus)',
-          'Interface multilingue et responsive adaptée mobile, tablette et bureau',
+          'Frontend React 18 + Vite + Tailwind CSS avec hook métier centralisé et API REST Node.js / Express structurée en couches sur MySQL / TiDB Cloud',
+          'Authentification JWT, validation de schémas, CORS multi-environnements et Stripe Checkout + webhooks en express.raw',
+          'KPIs opérateur, suivi des remboursements et déploiement séparé frontend et API sur Vercel',
         ],
-        stack: ['React', 'Node.js', 'JavaScript (ES6+)', 'Tailwind CSS', 'Stripe'],
+        stack: ['React 18', 'Vite', 'Tailwind CSS', 'Node.js', 'Express', 'MySQL / TiDB Cloud', 'JWT', 'Stripe', 'Vercel'],
         liveUrl: 'https://venta-de-billetes-web.vercel.app/',
         repoUrl: 'https://github.com/cyrille514/venta-de-billetes',
       },
@@ -188,7 +188,7 @@ export const portfolioContent: Record<
       {
         project: 'Venta de Billetes',
         type: 'Fullstack Ticketing',
-        stackSummary: 'React, Node.js, JavaScript (ES6+), Tailwind CSS',
+        stackSummary: 'React 18, Vite, Express, MySQL / TiDB Cloud, JWT, Stripe',
         status: 'En ligne',
       },
     ],
@@ -199,7 +199,7 @@ export const portfolioContent: Record<
     role: 'Desarrollador Web Fullstack Junior',
     heroTitle: 'Desarrollo aplicaciones web completas, fiables y responsivas.',
     heroSubtitle:
-      'Desde la interfaz de usuario responsiva hasta bases de datos relacionales, APIs y pasarelas de pago. Construyo soluciones estructuradas con JavaScript, React, Astro, Node.js, PostgreSQL y Supabase.',
+      'Desde la interfaz de usuario responsiva hasta bases de datos relacionales, APIs y pasarelas de pago. Construyo soluciones estructuradas con JavaScript, React, Astro, Node.js, PostgreSQL, MySQL y Supabase.',
     ctaProjects: 'Ver proyectos',
     ctaContact: 'Contactar',
     nav: {
@@ -245,15 +245,15 @@ export const portfolioContent: Record<
     skills: [
       {
         category: 'Frontend y UI',
-        items: ['HTML5', 'CSS3', 'Tailwind CSS', 'JavaScript (ES6+)', 'React', 'Astro'],
+        items: ['HTML5', 'CSS3', 'Tailwind CSS', 'JavaScript (ES6+)', 'React', 'Astro', 'Vite'],
       },
       {
         category: 'Backend y Bases de Datos',
-        items: ['Node.js', 'API REST', 'SSR', 'SQL', 'PostgreSQL', 'Supabase Auth'],
+        items: ['Node.js', 'Express', 'API REST', 'SSR', 'SQL', 'PostgreSQL', 'MySQL / TiDB Cloud', 'JWT', 'Supabase Auth'],
       },
       {
         category: 'Integraciones y Despliegue',
-        items: ['Stripe Checkout', 'Brevo', 'Retell.ai', 'Git y GitHub', 'Vercel', 'Netlify'],
+        items: ['Stripe Checkout y Webhooks', 'Brevo', 'Retell.ai', 'Git y GitHub', 'pnpm', 'Vercel', 'Netlify'],
       },
     ],
     projects: [
@@ -286,16 +286,16 @@ export const portfolioContent: Record<
         repoUrl: 'https://github.com/cyrille514/nacimientos-app',
       },
       {
-        title: 'Venta de Billetes — Reservas y Panel de Operador',
-        badge: 'Fullstack • React & Node.js',
+        title: 'Venta de Billetes — Billetterie y Panel de Operador',
+        badge: 'Fullstack • React, Express & MySQL',
         description:
-          'Aplicación web de venta de billetes de tren y autobús con búsqueda de trayectos, flujo de pago en varios pasos, impresión de billete y panel de control con gestión de reembolsos.',
+          'Aplicación fullstack de venta de billetes de tren y autobús con búsqueda de trayectos, flujo en varios pasos, impresión de billete, pagos con Stripe, webhooks y panel de operador con reembolsos.',
         highlights: [
-          'Flujo en 3 pasos: elección de trayecto, datos del pasajero/pago y billete listo para imprimir',
-          'Panel de operador con KPIs (ingresos netos, billetes vendidos, reembolsos y comparativa tren/bus)',
-          'Interfaz multiidioma y responsiva para móvil, tableta y escritorio',
+          'Frontend React 18 + Vite + Tailwind CSS con hook de negocio y API REST Node.js / Express por capas sobre MySQL / TiDB Cloud',
+          'Autenticación JWT, validación con esquemas, CORS multi-entorno y Stripe Checkout + webhooks con express.raw',
+          'KPIs de operador, gestión de reembolsos y despliegues separados de frontend y API en Vercel',
         ],
-        stack: ['React', 'Node.js', 'JavaScript (ES6+)', 'Tailwind CSS', 'Stripe'],
+        stack: ['React 18', 'Vite', 'Tailwind CSS', 'Node.js', 'Express', 'MySQL / TiDB Cloud', 'JWT', 'Stripe', 'Vercel'],
         liveUrl: 'https://venta-de-billetes-web.vercel.app/',
         repoUrl: 'https://github.com/cyrille514/venta-de-billetes',
       },
@@ -316,9 +316,10 @@ export const portfolioContent: Record<
       {
         project: 'Venta de Billetes',
         type: 'Fullstack Ticketing',
-        stackSummary: 'React, Node.js, JavaScript (ES6+), Tailwind CSS',
+        stackSummary: 'React 18, Vite, Express, MySQL / TiDB Cloud, JWT, Stripe',
         status: 'En línea',
       },
     ],
   },
 };
+
