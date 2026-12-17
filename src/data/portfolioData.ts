@@ -286,7 +286,7 @@ export const portfolioContent: Record<
         repoUrl: 'https://github.com/cyrille514/nacimientos-app',
       },
       {
-        title: 'Venta de Billetes — E-commerce_Ease-Viaje',
+        title: 'Venta de Billetes — Reservas y Panel de Operador',
         badge: 'Fullstack • React & Node.js',
         description:
           'Aplicación web de venta de billetes de tren y autobús con búsqueda de trayectos, flujo de pago en varios pasos, impresión de billete y panel de control con gestión de reembolsos.',
