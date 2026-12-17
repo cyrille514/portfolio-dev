@@ -168,7 +168,7 @@ export const portfolioContent: Record<
           'Interface multilingue et responsive adaptée mobile, tablette et bureau',
         ],
         stack: ['React', 'Node.js', 'JavaScript (ES6+)', 'Tailwind CSS', 'Stripe'],
-        liveUrl: 'https://VOTRE-URL-BILLETES.vercel.app',
+        liveUrl: 'https://venta-de-billetes-web.vercel.app/',
         repoUrl: 'https://github.com/cyrille514/venta-de-billetes',
       },
     ],
