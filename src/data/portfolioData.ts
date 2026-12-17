@@ -71,7 +71,7 @@ export const portfolioContent: Record<
     role: 'Développeur Web Fullstack Junior',
     heroTitle: 'Je conçois des applications web complètes, fiables et responsives.',
     heroSubtitle:
-      'De l’interface utilisateur responsive jusqu’aux bases de données relationnelles, APIs et paiements en ligne. Je développe des solutions web structurées en JavaScript, React, Astro, Node.js, PostgreSQL, MySQL et Supabase.',
+      'De l’interface utilisateur responsive jusqu’aux bases de données relationnelles, APIs REST, SSR et paiements en ligne. Je développe des solutions web structurées avec JavaScript (ES6+), TypeScript, React, Astro, Vite, Node.js, Express, PostgreSQL, MySQL / TiDB Cloud et Supabase.',
     ctaProjects: 'Voir mes projets',
     ctaContact: 'Me contacter',
     nav: {
@@ -93,7 +93,7 @@ export const portfolioContent: Record<
       skillsTitle: 'Compétences techniques',
       aboutTitle: 'À propos',
       aboutText:
-        'Développeur web fullstack junior orienté pratique et qualité de code. J’accorde une attention particulière à la séparation modulaire des responsabilités (DRY), à la sécurité des données et au design responsive mobile-first.',
+        'Développeur web fullstack junior orienté pratique et qualité de code. J’accorde une attention particulière à la séparation modulaire des responsabilités (DRY), à la sécurité des données, aux intégrations de paiement et au design responsive mobile-first sur mobile, tablette et bureau.',
       contactTitle: 'Travaillons ensemble',
       contactText:
         'Disponible pour un poste de développeur web fullstack junior ou une opportunité technique. Envoyez un message ou utilisez mes liens directs.',
@@ -117,15 +117,15 @@ export const portfolioContent: Record<
     skills: [
       {
         category: 'Frontend & UI',
-        items: ['HTML5', 'CSS3', 'Tailwind CSS', 'JavaScript (ES6+)', 'React', 'Astro', 'Vite'],
+        items: ['HTML5', 'CSS3', 'Tailwind CSS', 'JavaScript (ES6+)', 'TypeScript', 'React 18', 'Astro', 'Vite'],
       },
       {
         category: 'Backend & Bases de données',
         items: ['Node.js', 'Express', 'API REST', 'SSR', 'SQL', 'PostgreSQL', 'MySQL / TiDB Cloud', 'JWT', 'Supabase Auth'],
       },
       {
-        category: 'Intégrations & Déploiement',
-        items: ['Stripe Checkout & Webhooks', 'Brevo', 'Retell.ai', 'Git & GitHub', 'pnpm', 'Vercel', 'Netlify'],
+        category: 'Paiements, Intégrations & Déploiement',
+        items: ['Stripe Checkout', 'Stripe Webhooks (express.raw)', 'Brevo', 'Retell.ai', 'Git & GitHub', 'pnpm', 'Vercel', 'Netlify'],
       },
     ],
     projects: [
@@ -135,11 +135,11 @@ export const portfolioContent: Record<
         description:
           'Plateforme e-commerce automobile complète avec catalogue filtrable, authentification utilisateur, panier, paiement sécurisé Stripe et génération automatique de factures par e-mail.',
         highlights: [
-          'Base de données relationnelle PostgreSQL avec requêtes paramétrées',
+          'Architecture Node.js & Astro SSR avec base de données relationnelle PostgreSQL et requêtes paramétrées',
           'Authentification et gestion de profil via Supabase',
-          'Paiement Stripe Checkout, facturation idempotente et e-mails Brevo',
+          'Paiement Stripe Checkout, facturation idempotente et e-mails automatisés Brevo',
         ],
-        stack: ['PostgreSQL', 'Supabase', 'Stripe', 'Brevo', 'Astro SSR', 'Tailwind CSS'],
+        stack: ['Node.js', 'Astro SSR', 'Tailwind CSS', 'PostgreSQL', 'Supabase', 'Stripe Checkout', 'Brevo', 'Vercel'],
         liveUrl: 'https://tienda-coches.vercel.app',
         repoUrl: 'https://github.com/cyrille514/tienda-coches',
       },
@@ -150,10 +150,10 @@ export const portfolioContent: Record<
           'Application web responsive dédiée à la gestion et au suivi des enregistrements de naissances, avec recherche instantanée, filtrage et interface claire.',
         highlights: [
           'Gestion d’état dynamique, recherche et filtrage en temps réel avec React',
-          'Architecture client/serveur modulaire et design mobile-first',
+          'Architecture client/serveur modulaire avec Node.js et design mobile-first',
           'Déploiement continu sur Vercel',
         ],
-        stack: ['React', 'Node.js', 'JavaScript (ES6+)', 'Tailwind CSS', 'Vercel'],
+        stack: ['Node.js', 'React', 'JavaScript (ES6+)', 'Tailwind CSS', 'Vercel'],
         liveUrl: 'https://nacimientos-app-u8ha.vercel.app/',
         repoUrl: 'https://github.com/cyrille514/nacimientos-app',
       },
@@ -176,13 +176,13 @@ export const portfolioContent: Record<
       {
         project: 'Tienda Coches',
         type: 'Fullstack E-commerce',
-        stackSummary: 'Astro SSR, PostgreSQL, Supabase, Stripe, Brevo',
+        stackSummary: 'Node.js, Astro SSR, PostgreSQL, Supabase, Stripe, Brevo',
         status: 'En ligne',
       },
       {
         project: 'Gestion de Naissances',
         type: 'Fullstack Web App',
-        stackSummary: 'React, Node.js, JavaScript (ES6+), Tailwind CSS',
+        stackSummary: 'Node.js, React, JavaScript (ES6+), Tailwind CSS',
         status: 'En ligne',
       },
       {
@@ -199,7 +199,7 @@ export const portfolioContent: Record<
     role: 'Desarrollador Web Fullstack Junior',
     heroTitle: 'Desarrollo aplicaciones web completas, fiables y responsivas.',
     heroSubtitle:
-      'Desde la interfaz de usuario responsiva hasta bases de datos relacionales, APIs y pasarelas de pago. Construyo soluciones estructuradas con JavaScript, React, Astro, Node.js, PostgreSQL, MySQL y Supabase.',
+      'Desde la interfaz de usuario responsiva hasta bases de datos relacionales, APIs REST, SSR y pasarelas de pago. Construyo soluciones estructuradas con JavaScript (ES6+), TypeScript, React, Astro, Vite, Node.js, Express, PostgreSQL, MySQL / TiDB Cloud y Supabase.',
     ctaProjects: 'Ver proyectos',
     ctaContact: 'Contactar',
     nav: {
@@ -221,7 +221,7 @@ export const portfolioContent: Record<
       skillsTitle: 'Habilidades técnicas',
       aboutTitle: 'Sobre mí',
       aboutText:
-        'Desarrollador web fullstack junior enfocado en la práctica y la calidad del código. Priorizo la arquitectura modular (DRY), la seguridad de los datos y el diseño responsivo mobile-first.',
+        'Desarrollador web fullstack junior enfocado en la práctica y la calidad del código. Priorizo la arquitectura modular (DRY), la seguridad de los datos, las integraciones de pago y el diseño responsivo mobile-first en móvil, tableta y escritorio.',
       contactTitle: 'Trabajemos juntos',
       contactText:
         'Disponible para posiciones de desarrollador web fullstack junior o proyectos técnicos. Envía un mensaje o utiliza los enlaces directos.',
@@ -245,15 +245,15 @@ export const portfolioContent: Record<
     skills: [
       {
         category: 'Frontend y UI',
-        items: ['HTML5', 'CSS3', 'Tailwind CSS', 'JavaScript (ES6+)', 'React', 'Astro', 'Vite'],
+        items: ['HTML5', 'CSS3', 'Tailwind CSS', 'JavaScript (ES6+)', 'TypeScript', 'React 18', 'Astro', 'Vite'],
       },
       {
         category: 'Backend y Bases de Datos',
         items: ['Node.js', 'Express', 'API REST', 'SSR', 'SQL', 'PostgreSQL', 'MySQL / TiDB Cloud', 'JWT', 'Supabase Auth'],
       },
       {
-        category: 'Integraciones y Despliegue',
-        items: ['Stripe Checkout y Webhooks', 'Brevo', 'Retell.ai', 'Git y GitHub', 'pnpm', 'Vercel', 'Netlify'],
+        category: 'Pagos, Integraciones y Despliegue',
+        items: ['Stripe Checkout', 'Stripe Webhooks (express.raw)', 'Brevo', 'Retell.ai', 'Git y GitHub', 'pnpm', 'Vercel', 'Netlify'],
       },
     ],
     projects: [
@@ -263,25 +263,25 @@ export const portfolioContent: Record<
         description:
           'Plataforma e-commerce de vehículos con catálogo filtrable, autenticación de usuarios, carrito, pago seguro con Stripe y generación automática de facturas por correo.',
         highlights: [
-          'Base de datos relacional PostgreSQL con consultas parametrizadas',
+          'Arquitectura Node.js y Astro SSR con base de datos relacional PostgreSQL y consultas parametrizadas',
           'Autenticación y gestión de perfil mediante Supabase',
-          'Pago con Stripe Checkout, facturación idempotente y correos con Brevo',
+          'Pago con Stripe Checkout, facturación idempotente y correos automáticos con Brevo',
         ],
-        stack: ['PostgreSQL', 'Supabase', 'Stripe', 'Brevo', 'Astro SSR', 'Tailwind CSS'],
+        stack: ['Node.js', 'Astro SSR', 'Tailwind CSS', 'PostgreSQL', 'Supabase', 'Stripe Checkout', 'Brevo', 'Vercel'],
         liveUrl: 'https://tienda-coches.vercel.app',
         repoUrl: 'https://github.com/cyrille514/tienda-coches',
       },
       {
-        title: 'Gestión de Nacimientos — Aplicación Interactiva',
+        title: 'Gestión de Naissances — Aplicación Interactiva',
         badge: 'Fullstack • React & Node.js',
         description:
           'Aplicación web responsiva para la gestión y consulta de registros de nacimientos, con búsqueda rápida, filtros y diseño claro.',
         highlights: [
           'Gestión de estado dinámica, búsqueda y filtrado en tiempo real con React',
-          'Arquitectura cliente/servidor modular y diseño mobile-first',
+          'Arquitectura cliente/servidor modular con Node.js y diseño mobile-first',
           'Despliegue continuo en Vercel',
         ],
-        stack: ['React', 'Node.js', 'JavaScript (ES6+)', 'Tailwind CSS', 'Vercel'],
+        stack: ['Node.js', 'React', 'JavaScript (ES6+)', 'Tailwind CSS', 'Vercel'],
         liveUrl: 'https://nacimientos-app-u8ha.vercel.app/',
         repoUrl: 'https://github.com/cyrille514/nacimientos-app',
       },
@@ -304,13 +304,13 @@ export const portfolioContent: Record<
       {
         project: 'Tienda Coches',
         type: 'Fullstack E-commerce',
-        stackSummary: 'Astro SSR, PostgreSQL, Supabase, Stripe, Brevo',
+        stackSummary: 'Node.js, Astro SSR, PostgreSQL, Supabase, Stripe, Brevo',
         status: 'En línea',
       },
       {
-        project: 'Gestión de Nacimientos',
+        project: 'Gestión de Naissances',
         type: 'Fullstack Web App',
-        stackSummary: 'React, Node.js, JavaScript (ES6+), Tailwind CSS',
+        stackSummary: 'Node.js, React, JavaScript (ES6+), Tailwind CSS',
         status: 'En línea',
       },
       {
@@ -322,4 +322,3 @@ export const portfolioContent: Record<
     ],
   },
 };
-
