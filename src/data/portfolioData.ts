@@ -157,6 +157,20 @@ export const portfolioContent: Record<
         liveUrl: 'https://nacimientos-app-u8ha.vercel.app/',
         repoUrl: 'https://github.com/cyrille514/nacimientos-app',
       },
+      {
+        title: 'Venta de Billetes — Réservation & Dashboard Opérateur',
+        badge: 'Fullstack • React & Node.js',
+        description:
+          'Application web de réservation de billets (train et bus) avec recherche de trajets, parcours de paiement en plusieurs étapes, impression de billet et tableau de bord opérateur avec suivi des remboursements.',
+        highlights: [
+          'Parcours complet en 3 étapes : sélection du trajet, infos passager/paiement et billet imprimable',
+          'Tableau de bord opérateur avec KPIs (revenus nets, billets vendus, remboursements, train vs bus)',
+          'Interface multilingue et responsive adaptée mobile, tablette et bureau',
+        ],
+        stack: ['React', 'Node.js', 'JavaScript (ES6+)', 'Tailwind CSS', 'Stripe'],
+        liveUrl: 'https://VOTRE-URL-BILLETES.vercel.app',
+        repoUrl: 'https://github.com/cyrille514/venta-de-billetes',
+      },
     ],
     projectMatrix: [
       {
@@ -168,6 +182,12 @@ export const portfolioContent: Record<
       {
         project: 'Gestion de Naissances',
         type: 'Fullstack Web App',
+        stackSummary: 'React, Node.js, JavaScript (ES6+), Tailwind CSS',
+        status: 'En ligne',
+      },
+      {
+        project: 'Venta de Billetes',
+        type: 'Fullstack Ticketing',
         stackSummary: 'React, Node.js, JavaScript (ES6+), Tailwind CSS',
         status: 'En ligne',
       },
@@ -265,6 +285,20 @@ export const portfolioContent: Record<
         liveUrl: 'https://nacimientos-app-u8ha.vercel.app/',
         repoUrl: 'https://github.com/cyrille514/nacimientos-app',
       },
+      {
+        title: 'Venta de Billetes — Reservas y Panel de Operador',
+        badge: 'Fullstack • React & Node.js',
+        description:
+          'Aplicación web de venta de billetes de tren y autobús con búsqueda de trayectos, flujo de pago en varios pasos, impresión de billete y panel de control con gestión de reembolsos.',
+        highlights: [
+          'Flujo en 3 pasos: elección de trayecto, datos del pasajero/pago y billete listo para imprimir',
+          'Panel de operador con KPIs (ingresos netos, billetes vendidos, reembolsos y comparativa tren/bus)',
+          'Interfaz multiidioma y responsiva para móvil, tableta y escritorio',
+        ],
+        stack: ['React', 'Node.js', 'JavaScript (ES6+)', 'Tailwind CSS', 'Stripe'],
+        liveUrl: 'https://venta-de-billetes-web.vercel.app/',
+        repoUrl: 'https://github.com/cyrille514/venta-de-billetes',
+      },
     ],
     projectMatrix: [
       {
@@ -276,6 +310,12 @@ export const portfolioContent: Record<
       {
         project: 'Gestión de Nacimientos',
         type: 'Fullstack Web App',
+        stackSummary: 'React, Node.js, JavaScript (ES6+), Tailwind CSS',
+        status: 'En línea',
+      },
+      {
+        project: 'Venta de Billetes',
+        type: 'Fullstack Ticketing',
         stackSummary: 'React, Node.js, JavaScript (ES6+), Tailwind CSS',
         status: 'En línea',
       },
