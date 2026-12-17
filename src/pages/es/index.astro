@@ -1,9 +1,11 @@
 ---
+import '../../styles/global.css';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ProjectCard from '../../components/ProjectCard.astro';
 import { portfolioContent } from '../../data/portfolioData';
 
 const t = portfolioContent.es;
+const contactEmail = 'cyrillenyamitchamba67@gmail.com';
 ---
 
 <BaseLayout lang="es">
@@ -39,7 +41,7 @@ const t = portfolioContent.es;
   </section>
 
   <!-- Proyectos -->
-  <section id="projects" class="min-w-0 space-y-8 border-t border-zinc-800/80 py-14 sm:py-16">
+  <section id="projects" class="min-w-0 scroll-mt-24 space-y-8 border-t border-zinc-800/80 py-14 sm:py-16">
     <div class="min-w-0 space-y-1.5">
       <h2 class="text-2xl font-bold tracking-tight text-white sm:text-3xl">
         {t.sections.projectsTitle}
@@ -90,7 +92,7 @@ const t = portfolioContent.es;
   </section>
 
   <!-- Habilidades -->
-  <section id="skills" class="min-w-0 space-y-8 border-t border-zinc-800/80 py-14 sm:py-16">
+  <section id="skills" class="min-w-0 scroll-mt-24 space-y-8 border-t border-zinc-800/80 py-14 sm:py-16">
     <h2 class="text-2xl font-bold tracking-tight text-white sm:text-3xl">
       {t.sections.skillsTitle}
     </h2>
@@ -111,7 +113,7 @@ const t = portfolioContent.es;
   </section>
 
   <!-- Sobre mí y Contacto -->
-  <section id="about" class="grid min-w-0 grid-cols-1 gap-8 border-t border-zinc-800/80 py-14 sm:py-16 lg:grid-cols-12 lg:gap-10">
+  <section id="about" class="grid min-w-0 scroll-mt-24 grid-cols-1 gap-8 border-t border-zinc-800/80 py-14 sm:py-16 lg:grid-cols-12 lg:gap-10">
     <div class="min-w-0 space-y-4 lg:col-span-5">
       <h2 class="text-2xl font-bold tracking-tight text-white sm:text-3xl">
         {t.sections.aboutTitle}
@@ -121,10 +123,10 @@ const t = portfolioContent.es;
       </p>
       <div class="flex flex-col gap-2.5 pt-2 sm:flex-row sm:flex-wrap">
         <a
-          href="mailto:cyrillenyamitchamba67@gmail.com"
+          href={`mailto:${contactEmail}`}
           class="inline-flex min-w-0 items-center justify-center break-all rounded-lg bg-white px-4 py-2.5 text-xs font-semibold text-zinc-950 transition-colors hover:bg-zinc-200 sm:break-normal"
         >
-          cyrillenyamitchamba67@gmail.com
+          {contactEmail}
         </a>
         <a
           href="https://github.com/cyrille514"
@@ -137,7 +139,7 @@ const t = portfolioContent.es;
       </div>
     </div>
 
-    <div id="contact" class="min-w-0 rounded-2xl border border-zinc-800/80 bg-zinc-900/45 p-6 sm:p-7 lg:col-span-7">
+    <div id="contact" class="min-w-0 scroll-mt-24 rounded-2xl border border-zinc-800/80 bg-zinc-900/45 p-6 sm:p-7 lg:col-span-7">
       <div class="space-y-1.5">
         <h2 class="text-xl font-bold tracking-tight text-white">{t.sections.contactTitle}</h2>
         <p class="text-sm leading-relaxed text-zinc-400">{t.sections.contactText}</p>
@@ -194,13 +196,13 @@ const t = portfolioContent.es;
           >
             {t.form.submitButton}
           </button>
-          <p id="form-status-es" role="status" class="text-xs text-zinc-400"></p>
+          <p id="form-status-es" role="status" aria-live="polite" class="text-xs text-zinc-400"></p>
         </div>
       </form>
     </div>
   </section>
 
-  <script define:vars={{ sentNotice: t.form.sentNotice }}>
+  <script define:vars={{ sentNotice: t.form.sentNotice, contactEmail }}>
     const form = document.getElementById('contact-form-es');
     const statusEl = document.getElementById('form-status-es');
     if (form instanceof HTMLFormElement && statusEl) {
@@ -210,11 +212,13 @@ const t = portfolioContent.es;
         const name = String(data.get('name') ?? '').trim();
         const email = String(data.get('email') ?? '').trim();
         const message = String(data.get('message') ?? '').trim();
-        const subject = encodeURIComponent(`Portfolio — ${name}`);
+        const subject = encodeURIComponent(`Portafolio — ${name}`);
         const body = encodeURIComponent(`Nombre: ${name}\nCorreo electrónico: ${email}\n\n${message}`);
         statusEl.textContent = sentNotice;
-        window.location.href = `mailto:cyrillenyamitchamba67@gmail.com?subject=${subject}&body=${body}`;
+        form.reset();
+        window.location.href = `mailto:${contactEmail}?subject=${subject}&body=${body}`;
       });
     }
   </script>
 </BaseLayout>
+
