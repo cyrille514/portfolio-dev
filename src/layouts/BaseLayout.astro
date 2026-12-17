@@ -1,5 +1,4 @@
 ---
-import '../styles/global.css';
 import Navbar from '../components/Navbar.astro';
 import { portfolioContent, type Lang } from '../data/portfolioData';
 
@@ -8,7 +7,7 @@ interface Props {
 }
 
 const { lang } = Astro.props;
-const content = portfolioContent[lang];
+const t = portfolioContent[lang];
 ---
 
 <!doctype html>
@@ -16,16 +15,41 @@ const content = portfolioContent[lang];
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>{content.metaTitle}</title>
+    <meta name="description" content={t.heroSubtitle} />
+    <title>{t.metaTitle}</title>
   </head>
-  <body class="min-h-screen overflow-x-hidden bg-zinc-950 text-zinc-100 antialiased selection:bg-indigo-500/30 selection:text-indigo-200">
-    <Navbar lang={lang} nav={content.nav} />
-    <main class="mx-auto w-full max-w-6xl min-w-0 px-4 py-12 sm:px-6 sm:py-16 lg:px-8 lg:py-20">
+  <body class="relative flex min-h-screen flex-col overflow-x-hidden bg-zinc-950 text-zinc-100 antialiased selection:bg-indigo-500/30 selection:text-indigo-200">
+    <!-- Halo d'ambiance SaaS très discret en arrière-plan -->
+    <div
+      aria-hidden="true"
+      class="pointer-events-none fixed inset-x-0 top-0 -z-10 h-[520px] bg-[radial-gradient(ellipse_80%_55%_at_50%_-15%,rgba(99,102,241,0.16),transparent)]"
+    ></div>
+
+    <Navbar lang={lang} nav={t.nav} />
+
+    <main class="mx-auto w-full max-w-6xl min-w-0 flex-1 px-4 pt-12 pb-16 sm:px-6 sm:pt-16 lg:px-8">
       <slot />
     </main>
-    <footer class="border-t border-zinc-800/80 py-8 text-center text-xs text-zinc-500">
-      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        © {new Date().getFullYear()} Cyrille Nyami — Fullstack Web Developer
+
+    <footer class="border-t border-zinc-800/80 bg-zinc-950/80 py-8 text-xs text-zinc-500">
+      <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-3 px-4 sm:flex-row sm:px-6 lg:px-8">
+        <p>© {new Date().getFullYear()} Cyrille Nyami — {t.role}</p>
+        <div class="flex items-center gap-4">
+          <a
+            href="https://github.com/cyrille514"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="transition-colors hover:text-zinc-200"
+          >
+            GitHub
+          </a>
+          <a
+            href="mailto:cyrillenyamitchamba67@gmail.com"
+            class="transition-colors hover:text-zinc-200"
+          >
+            Email
+          </a>
+        </div>
       </div>
     </footer>
   </body>
