@@ -117,11 +117,11 @@ export const portfolioContent: Record<
     skills: [
       {
         category: 'Frontend & UI',
-        items: ['HTML5', 'CSS3', 'Tailwind CSS', 'JavaScript (ES6+)', 'TypeScript', 'React 18', 'Astro', 'Vite'],
+        items: ['HTML5', 'CSS3', 'Tailwind CSS 4', 'JavaScript (ES6+)', 'TypeScript', 'React 18', 'React Router', 'Astro', 'Vite', 'Lucide', 'jsPDF'],
       },
       {
         category: 'Backend & Bases de données',
-        items: ['Node.js', 'Express', 'API REST', 'SSR', 'SQL', 'PostgreSQL', 'MySQL / TiDB Cloud', 'JWT', 'Supabase Auth'],
+        items: ['Node.js', 'Express 5', 'API REST', 'SSR', 'Zod', 'Helmet', 'express-rate-limit', 'SQL', 'PostgreSQL', 'MySQL / TiDB Cloud', 'JWT', 'Supabase (Auth, RLS)'],
       },
       {
         category: 'Paiements, Intégrations & Déploiement',
@@ -145,15 +145,15 @@ export const portfolioContent: Record<
       },
       {
         title: 'Gestion de Naissances — Application Interactive',
-        badge: 'Fullstack • React & Node.js',
+        badge: 'Fullstack • React, Express 5 & Supabase',
         description:
-          'Application web responsive dédiée à la gestion et au suivi des enregistrements de naissances, avec recherche instantanée, filtrage et interface claire.',
+          'Application web responsive dédiée à la gestion et au suivi des enregistrements de naissances, avec recherche instantanée, filtrage, export PDF et API sécurisée.',
         highlights: [
-          'Gestion d’état dynamique, recherche et filtrage en temps réel avec React',
-          'Architecture client/serveur modulaire avec Node.js et design mobile-first',
-          'Déploiement continu sur Vercel',
+          'Client React, Vite, Tailwind CSS 4, React Router, Lucide et génération de documents PDF avec jsPDF',
+          'API Node.js / Express 5 sécurisée avec validation Zod, Helmet et express-rate-limit',
+          'Données et accès gérés via Supabase (PostgreSQL, Auth, RLS) avec déploiement séparé client et API sur Vercel',
         ],
-        stack: ['Node.js', 'React', 'JavaScript (ES6+)', 'Tailwind CSS', 'Vercel'],
+        stack: ['React', 'Vite', 'Tailwind CSS 4', 'React Router', 'Lucide', 'jsPDF', 'Node.js', 'Express 5', 'Zod', 'Helmet', 'express-rate-limit', 'Supabase (PostgreSQL, Auth, RLS)', 'Vercel'],
         liveUrl: 'https://nacimientos-app-u8ha.vercel.app/',
         repoUrl: 'https://github.com/cyrille514/nacimientos-app',
       },
@@ -182,7 +182,7 @@ export const portfolioContent: Record<
       {
         project: 'Gestion de Naissances',
         type: 'Fullstack Web App',
-        stackSummary: 'Node.js, React, JavaScript (ES6+), Tailwind CSS',
+        stackSummary: 'React, Vite, Tailwind CSS 4, Express 5, Zod, Helmet, Supabase (RLS)',
         status: 'En ligne',
       },
       {
@@ -245,11 +245,11 @@ export const portfolioContent: Record<
     skills: [
       {
         category: 'Frontend y UI',
-        items: ['HTML5', 'CSS3', 'Tailwind CSS', 'JavaScript (ES6+)', 'TypeScript', 'React 18', 'Astro', 'Vite'],
+        items: ['HTML5', 'CSS3', 'Tailwind CSS 4', 'JavaScript (ES6+)', 'TypeScript', 'React 18', 'React Router', 'Astro', 'Vite', 'Lucide', 'jsPDF'],
       },
       {
         category: 'Backend y Bases de Datos',
-        items: ['Node.js', 'Express', 'API REST', 'SSR', 'SQL', 'PostgreSQL', 'MySQL / TiDB Cloud', 'JWT', 'Supabase Auth'],
+        items: ['Node.js', 'Express 5', 'API REST', 'SSR', 'Zod', 'Helmet', 'express-rate-limit', 'SQL', 'PostgreSQL', 'MySQL / TiDB Cloud', 'JWT', 'Supabase (Auth, RLS)'],
       },
       {
         category: 'Pagos, Integraciones y Despliegue',
@@ -272,16 +272,16 @@ export const portfolioContent: Record<
         repoUrl: 'https://github.com/cyrille514/tienda-coches',
       },
       {
-        title: 'Gestión de Naissances — Aplicación Interactiva',
-        badge: 'Fullstack • React & Node.js',
+        title: 'Gestión de Nacimientos — Aplicación Interactiva',
+        badge: 'Fullstack • React, Express 5 & Supabase',
         description:
-          'Aplicación web responsiva para la gestión y consulta de registros de nacimientos, con búsqueda rápida, filtros y diseño claro.',
+          'Aplicación web responsiva para la gestión y consulta de registros de nacimientos, con búsqueda rápida, filtros, exportación a PDF y API segura.',
         highlights: [
-          'Gestión de estado dinámica, búsqueda y filtrado en tiempo real con React',
-          'Arquitectura cliente/servidor modular con Node.js y diseño mobile-first',
-          'Despliegue continuo en Vercel',
+          'Cliente React, Vite, Tailwind CSS 4, React Router, Lucide y generación de PDF con jsPDF',
+          'API Node.js / Express 5 asegurada con validación Zod, Helmet y express-rate-limit',
+          'Datos y acceso mediante Supabase (PostgreSQL, Auth, RLS) con despliegue separado de cliente y API en Vercel',
         ],
-        stack: ['Node.js', 'React', 'JavaScript (ES6+)', 'Tailwind CSS', 'Vercel'],
+        stack: ['React', 'Vite', 'Tailwind CSS 4', 'React Router', 'Lucide', 'jsPDF', 'Node.js', 'Express 5', 'Zod', 'Helmet', 'express-rate-limit', 'Supabase (PostgreSQL, Auth, RLS)', 'Vercel'],
         liveUrl: 'https://nacimientos-app-u8ha.vercel.app/',
         repoUrl: 'https://github.com/cyrille514/nacimientos-app',
       },
@@ -308,9 +308,9 @@ export const portfolioContent: Record<
         status: 'En línea',
       },
       {
-        project: 'Gestión de Naissances',
+        project: 'Gestión de Nacimientos',
         type: 'Fullstack Web App',
-        stackSummary: 'Node.js, React, JavaScript (ES6+), Tailwind CSS',
+        stackSummary: 'React, Vite, Tailwind CSS 4, Express 5, Zod, Helmet, Supabase (RLS)',
         status: 'En línea',
       },
       {
