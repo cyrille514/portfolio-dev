@@ -71,7 +71,7 @@ export const portfolioContent: Record<
     role: 'Développeur Web Fullstack Junior',
     heroTitle: 'Je conçois des applications web complètes, fiables et responsives.',
     heroSubtitle:
-      'De l’interface utilisateur responsive jusqu’aux bases de données relationnelles, APIs REST, SSR et paiements en ligne. Je développe des solutions web structurées avec JavaScript (ES6+), TypeScript, React, Astro, Vite, Node.js, Express, PostgreSQL, MySQL / TiDB Cloud et Supabase.',
+      'De l’interface utilisateur responsive jusqu’aux bases de données relationnelles, APIs REST, SSR et paiements en ligne. Je développe des solutions web structurées avec JavaScript (ES6+), TypeScript, React, Astro, Vite, Node.js, Express, PostgreSQL, MySQL / TiDB Cloud, Supabase et des workflows assistés par IA.',
     ctaProjects: 'Voir mes projets',
     ctaContact: 'Me contacter',
     nav: {
@@ -82,7 +82,7 @@ export const portfolioContent: Record<
     },
     sections: {
       projectsTitle: 'Projets sélectionnés',
-      projectsSubtitle: 'Applications fullstack, architecture modulaire et déploiement continu.',
+      projectsSubtitle: 'Applications fullstack, architecture modulaire, déploiement continu et accompagnement par IA.',
       matrixTitle: 'Vue d’ensemble technique',
       matrixHeaders: {
         project: 'Projet',
@@ -93,7 +93,7 @@ export const portfolioContent: Record<
       skillsTitle: 'Compétences techniques',
       aboutTitle: 'À propos',
       aboutText:
-        'Développeur web fullstack junior orienté pratique et qualité de code. J’accorde une attention particulière à la séparation modulaire des responsabilités (DRY), à la sécurité des données, aux intégrations de paiement et au design responsive mobile-first sur mobile, tablette et bureau.',
+        'Développeur web fullstack junior orienté pratique et qualité de code. J’accorde une attention particulière à la séparation modulaire des responsabilités (DRY), à la sécurité des données, aux intégrations de paiement et au design responsive mobile-first. L’IA fait partie intégrante de ma méthode de travail comme levier clé pour concevoir, déboguer, documenter et accélérer la réalisation des projets.',
       contactTitle: 'Travaillons ensemble',
       contactText:
         'Disponible pour un poste de développeur web fullstack junior ou une opportunité technique. Envoyez un message ou utilisez mes liens directs.',
@@ -124,8 +124,19 @@ export const portfolioContent: Record<
         items: ['Node.js', 'Express 5', 'API REST', 'SSR', 'Zod', 'Helmet', 'express-rate-limit', 'SQL', 'PostgreSQL', 'MySQL / TiDB Cloud', 'JWT', 'Supabase (Auth, RLS)'],
       },
       {
-        category: 'Paiements, Intégrations & Déploiement',
-        items: ['Stripe Checkout', 'Stripe Webhooks (express.raw)', 'Brevo', 'Retell.ai', 'Git & GitHub', 'pnpm', 'Vercel', 'Netlify'],
+        category: 'IA, Paiements, Intégrations & Déploiement',
+        items: [
+          'IA (Développement assisté par IA)',
+          'Prompt Engineering',
+          'Retell.ai',
+          'Stripe Checkout',
+          'Stripe Webhooks (express.raw)',
+          'Brevo',
+          'Git & GitHub',
+          'pnpm',
+          'Vercel',
+          'Netlify',
+        ],
       },
     ],
     projects: [
@@ -139,7 +150,7 @@ export const portfolioContent: Record<
           'Authentification et gestion de profil via Supabase',
           'Paiement Stripe Checkout, facturation idempotente et e-mails automatisés Brevo',
         ],
-        stack: ['Node.js', 'Astro SSR', 'Tailwind CSS', 'PostgreSQL', 'Supabase', 'Stripe Checkout', 'Brevo', 'Vercel'],
+        stack: ['Node.js', 'Astro SSR', 'Tailwind CSS', 'PostgreSQL', 'Supabase', 'Stripe Checkout', 'Brevo', 'IA', 'Vercel'],
         liveUrl: 'https://tienda-coches.vercel.app',
         repoUrl: 'https://github.com/cyrille514/tienda-coches',
       },
@@ -153,7 +164,7 @@ export const portfolioContent: Record<
           'API Node.js / Express 5 sécurisée avec validation Zod, Helmet et express-rate-limit',
           'Données et accès gérés via Supabase (PostgreSQL, Auth, RLS) avec déploiement séparé client et API sur Vercel',
         ],
-        stack: ['React', 'Vite', 'Tailwind CSS 4', 'React Router', 'Lucide', 'jsPDF', 'Node.js', 'Express 5', 'Zod', 'Helmet', 'express-rate-limit', 'Supabase (PostgreSQL, Auth, RLS)', 'Vercel'],
+        stack: ['React', 'Vite', 'Tailwind CSS 4', 'React Router', 'Lucide', 'jsPDF', 'Node.js', 'Express 5', 'Zod', 'Helmet', 'express-rate-limit', 'Supabase (PostgreSQL, Auth, RLS)', 'IA', 'Vercel'],
         liveUrl: 'https://nacimientos-app-u8ha.vercel.app/',
         repoUrl: 'https://github.com/cyrille514/nacimientos-app',
       },
@@ -167,7 +178,7 @@ export const portfolioContent: Record<
           'Authentification JWT, validation de schémas, CORS multi-environnements et Stripe Checkout + webhooks en express.raw',
           'KPIs opérateur, suivi des remboursements et déploiement séparé frontend et API sur Vercel',
         ],
-        stack: ['React 18', 'Vite', 'Tailwind CSS', 'Node.js', 'Express', 'MySQL / TiDB Cloud', 'JWT', 'Stripe', 'Vercel'],
+        stack: ['React 18', 'Vite', 'Tailwind CSS', 'Node.js', 'Express', 'MySQL / TiDB Cloud', 'JWT', 'Stripe', 'IA', 'Vercel'],
         liveUrl: 'https://venta-de-billetes-web.vercel.app/',
         repoUrl: 'https://github.com/cyrille514/venta-de-billetes',
       },
@@ -176,19 +187,19 @@ export const portfolioContent: Record<
       {
         project: 'Tienda Coches',
         type: 'Fullstack E-commerce',
-        stackSummary: 'Node.js, Astro SSR, PostgreSQL, Supabase, Stripe, Brevo',
+        stackSummary: 'Node.js, Astro SSR, PostgreSQL, Supabase, Stripe, Brevo, IA',
         status: 'En ligne',
       },
       {
         project: 'Gestion de Naissances',
         type: 'Fullstack Web App',
-        stackSummary: 'React, Vite, Tailwind CSS 4, Express 5, Zod, Helmet, Supabase (RLS)',
+        stackSummary: 'React, Vite, Tailwind CSS 4, Express 5, Zod, Helmet, Supabase (RLS), IA',
         status: 'En ligne',
       },
       {
         project: 'Venta de Billetes',
         type: 'Fullstack Ticketing',
-        stackSummary: 'React 18, Vite, Express, MySQL / TiDB Cloud, JWT, Stripe',
+        stackSummary: 'React 18, Vite, Express, MySQL / TiDB Cloud, JWT, Stripe, IA',
         status: 'En ligne',
       },
     ],
@@ -199,7 +210,7 @@ export const portfolioContent: Record<
     role: 'Desarrollador Web Fullstack Junior',
     heroTitle: 'Desarrollo aplicaciones web completas, fiables y responsivas.',
     heroSubtitle:
-      'Desde la interfaz de usuario responsiva hasta bases de datos relacionales, APIs REST, SSR y pasarelas de pago. Construyo soluciones estructuradas con JavaScript (ES6+), TypeScript, React, Astro, Vite, Node.js, Express, PostgreSQL, MySQL / TiDB Cloud y Supabase.',
+      'Desde la interfaz de usuario responsiva hasta bases de datos relacionales, APIs REST, SSR y pasarelas de pago. Construyo soluciones estructuradas con JavaScript (ES6+), TypeScript, React, Astro, Vite, Node.js, Express, PostgreSQL, MySQL / TiDB Cloud, Supabase y flujos de trabajo asistidos por IA.',
     ctaProjects: 'Ver proyectos',
     ctaContact: 'Contactar',
     nav: {
@@ -210,7 +221,7 @@ export const portfolioContent: Record<
     },
     sections: {
       projectsTitle: 'Proyectos destacados',
-      projectsSubtitle: 'Aplicaciones fullstack, arquitectura modular y despliegue continuo.',
+      projectsSubtitle: 'Aplicaciones fullstack, arquitectura modular, despliegue continuo y acompañamiento con IA.',
       matrixTitle: 'Resumen técnico',
       matrixHeaders: {
         project: 'Proyecto',
@@ -221,7 +232,7 @@ export const portfolioContent: Record<
       skillsTitle: 'Habilidades técnicas',
       aboutTitle: 'Sobre mí',
       aboutText:
-        'Desarrollador web fullstack junior enfocado en la práctica y la calidad del código. Priorizo la arquitectura modular (DRY), la seguridad de los datos, las integraciones de pago y el diseño responsivo mobile-first en móvil, tableta y escritorio.',
+        'Desarrollador web fullstack junior enfocado en la práctica y la calidad del código. Priorizo la arquitectura modular (DRY), la seguridad de los datos, las integraciones de pago y el diseño responsivo mobile-first en móvil, tableta y escritorio. La IA forma parte clave de mi metodología para diseñar, depurar, documentar y acelerar el desarrollo de los proyectos.',
       contactTitle: 'Trabajemos juntos',
       contactText:
         'Disponible para posiciones de desarrollador web fullstack junior o proyectos técnicos. Envía un mensaje o utiliza los enlaces directos.',
@@ -252,8 +263,19 @@ export const portfolioContent: Record<
         items: ['Node.js', 'Express 5', 'API REST', 'SSR', 'Zod', 'Helmet', 'express-rate-limit', 'SQL', 'PostgreSQL', 'MySQL / TiDB Cloud', 'JWT', 'Supabase (Auth, RLS)'],
       },
       {
-        category: 'Pagos, Integraciones y Despliegue',
-        items: ['Stripe Checkout', 'Stripe Webhooks (express.raw)', 'Brevo', 'Retell.ai', 'Git y GitHub', 'pnpm', 'Vercel', 'Netlify'],
+        category: 'IA, Pagos, Integraciones y Despliegue',
+        items: [
+          'IA (Desarrollo asistido por IA)',
+          'Prompt Engineering',
+          'Retell.ai',
+          'Stripe Checkout',
+          'Stripe Webhooks (express.raw)',
+          'Brevo',
+          'Git y GitHub',
+          'pnpm',
+          'Vercel',
+          'Netlify',
+        ],
       },
     ],
     projects: [
@@ -267,7 +289,7 @@ export const portfolioContent: Record<
           'Autenticación y gestión de perfil mediante Supabase',
           'Pago con Stripe Checkout, facturación idempotente y correos automáticos con Brevo',
         ],
-        stack: ['Node.js', 'Astro SSR', 'Tailwind CSS', 'PostgreSQL', 'Supabase', 'Stripe Checkout', 'Brevo', 'Vercel'],
+        stack: ['Node.js', 'Astro SSR', 'Tailwind CSS', 'PostgreSQL', 'Supabase', 'Stripe Checkout', 'Brevo', 'IA', 'Vercel'],
         liveUrl: 'https://tienda-coches.vercel.app',
         repoUrl: 'https://github.com/cyrille514/tienda-coches',
       },
@@ -281,7 +303,7 @@ export const portfolioContent: Record<
           'API Node.js / Express 5 asegurada con validación Zod, Helmet y express-rate-limit',
           'Datos y acceso mediante Supabase (PostgreSQL, Auth, RLS) con despliegue separado de cliente y API en Vercel',
         ],
-        stack: ['React', 'Vite', 'Tailwind CSS 4', 'React Router', 'Lucide', 'jsPDF', 'Node.js', 'Express 5', 'Zod', 'Helmet', 'express-rate-limit', 'Supabase (PostgreSQL, Auth, RLS)', 'Vercel'],
+        stack: ['React', 'Vite', 'Tailwind CSS 4', 'React Router', 'Lucide', 'jsPDF', 'Node.js', 'Express 5', 'Zod', 'Helmet', 'express-rate-limit', 'Supabase (PostgreSQL, Auth, RLS)', 'IA', 'Vercel'],
         liveUrl: 'https://nacimientos-app-u8ha.vercel.app/',
         repoUrl: 'https://github.com/cyrille514/nacimientos-app',
       },
@@ -295,7 +317,7 @@ export const portfolioContent: Record<
           'Autenticación JWT, validación con esquemas, CORS multi-entorno y Stripe Checkout + webhooks con express.raw',
           'KPIs de operador, gestión de reembolsos y despliegues separados de frontend y API en Vercel',
         ],
-        stack: ['React 18', 'Vite', 'Tailwind CSS', 'Node.js', 'Express', 'MySQL / TiDB Cloud', 'JWT', 'Stripe', 'Vercel'],
+        stack: ['React 18', 'Vite', 'Tailwind CSS', 'Node.js', 'Express', 'MySQL / TiDB Cloud', 'JWT', 'Stripe', 'IA', 'Vercel'],
         liveUrl: 'https://venta-de-billetes-web.vercel.app/',
         repoUrl: 'https://github.com/cyrille514/venta-de-billetes',
       },
@@ -304,19 +326,19 @@ export const portfolioContent: Record<
       {
         project: 'Tienda Coches',
         type: 'Fullstack E-commerce',
-        stackSummary: 'Node.js, Astro SSR, PostgreSQL, Supabase, Stripe, Brevo',
+        stackSummary: 'Node.js, Astro SSR, PostgreSQL, Supabase, Stripe, Brevo, IA',
         status: 'En línea',
       },
       {
         project: 'Gestión de Nacimientos',
         type: 'Fullstack Web App',
-        stackSummary: 'React, Vite, Tailwind CSS 4, Express 5, Zod, Helmet, Supabase (RLS)',
+        stackSummary: 'React, Vite, Tailwind CSS 4, Express 5, Zod, Helmet, Supabase (RLS), IA',
         status: 'En línea',
       },
       {
         project: 'Venta de Billetes',
         type: 'Fullstack Ticketing',
-        stackSummary: 'React 18, Vite, Express, MySQL / TiDB Cloud, JWT, Stripe',
+        stackSummary: 'React 18, Vite, Express, MySQL / TiDB Cloud, JWT, Stripe, IA',
         status: 'En línea',
       },
     ],
