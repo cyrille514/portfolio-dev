@@ -210,9 +210,9 @@ export const portfolioContent: Record<
     role: 'Desarrollador Web Fullstack Junior',
     heroTitle: 'Desarrollo aplicaciones web completas, fiables y responsivas.',
     heroSubtitle:
-      'Desde la interfaz de usuario responsiva hasta bases de datos relacionales, APIs REST, SSR y pasarelas de pago. Construyo soluciones estructuradas con JavaScript (ES6+), TypeScript, React, Astro, Vite, Node.js, Express, PostgreSQL, MySQL / TiDB Cloud, Supabase y flujos de trabajo asistidos por IA.',
-    ctaProjects: 'Ver proyectos',
-    ctaContact: 'Contactar',
+      'Desde la creación de interfaces de usuario hasta la implementación de bases de datos, API REST y funcionalidades de pago, diseño soluciones web estructuradas y fiables. Utilizo principalmente JavaScript, TypeScript, React, Astro, Node.js, Express, PostgreSQL, MySQL, Supabase y herramientas de IA para acompañarme en ciertas etapas del desarrollo y ganar en eficiencia.',
+    ctaProjects: 'Ver mis proyectos',
+    ctaContact: 'Contactarme',
     nav: {
       about: 'Sobre mí',
       projects: 'Proyectos',
@@ -220,9 +220,9 @@ export const portfolioContent: Record<
       contact: 'Contacto',
     },
     sections: {
-      projectsTitle: 'Proyectos destacados',
-      projectsSubtitle: 'Aplicaciones fullstack, arquitectura modular, despliegue continuo y acompañamiento con IA.',
-      matrixTitle: 'Resumen técnico',
+      projectsTitle: 'Proyectos seleccionados',
+      projectsSubtitle: 'Aplicaciones fullstack, arquitectura modular, despliegue continuo y acompañamiento por IA.',
+      matrixTitle: 'Visión general técnica',
       matrixHeaders: {
         project: 'Proyecto',
         type: 'Alcance',
@@ -232,10 +232,10 @@ export const portfolioContent: Record<
       skillsTitle: 'Habilidades técnicas',
       aboutTitle: 'Sobre mí',
       aboutText:
-        'Desarrollador web fullstack junior enfocado en la práctica y la calidad del código. Priorizo la arquitectura modular (DRY), la seguridad de los datos, las integraciones de pago y el diseño responsivo mobile-first en móvil, tableta y escritorio. La IA forma parte clave de mi metodología para diseñar, depurar, documentar y acelerar el desarrollo de los proyectos.',
+        'Desarrollador web fullstack junior orientado a la práctica y a la calidad del código. Presto especial atención a la separación modular de responsabilidades (DRY), a la seguridad de los datos, a las integraciones de pago y al diseño responsivo mobile-first. La IA forma parte integral de mi método de trabajo como palanca clave para diseñar, depurar, documentar y acelerar la realización de los proyectos.',
       contactTitle: 'Trabajemos juntos',
       contactText:
-        'Disponible para posiciones de desarrollador web fullstack junior o proyectos técnicos. Envía un mensaje o utiliza los enlaces directos.',
+        'Disponible para un puesto de desarrollador web fullstack junior o una oportunidad técnica. Envía un mensaje o utiliza mis enlaces directos.',
     },
     form: {
       nameLabel: 'Nombre',
@@ -243,13 +243,13 @@ export const portfolioContent: Record<
       emailLabel: 'Correo electrónico',
       emailPlaceholder: 'tu@ejemplo.com',
       messageLabel: 'Mensaje',
-      messagePlaceholder: 'Cuéntame sobre el puesto o proyecto...',
+      messagePlaceholder: 'Describe tu necesidad u oportunidad...',
       submitButton: 'Enviar mensaje',
       sentNotice:
-        'Mensaje preparado en tu gestor de correo. También puedes escribir directamente a cyrillenyamitchamba67@gmail.com.',
+        'Mensaje listo en tu cliente de correo. También puedes escribir directamente a cyrillenyamitchamba67@gmail.com.',
     },
     labels: {
-      liveDemo: 'Demo en vivo',
+      liveDemo: 'Demo en línea',
       sourceCode: 'Código GitHub',
       keyPoints: 'Puntos clave',
     },
@@ -259,7 +259,7 @@ export const portfolioContent: Record<
         items: ['HTML5', 'CSS3', 'Tailwind CSS 4', 'JavaScript (ES6+)', 'TypeScript', 'React 18', 'React Router', 'Astro', 'Vite', 'Lucide', 'jsPDF'],
       },
       {
-        category: 'Backend y Bases de Datos',
+        category: 'Backend y Bases de datos',
         items: ['Node.js', 'Express 5', 'API REST', 'SSR', 'Zod', 'Helmet', 'express-rate-limit', 'SQL', 'PostgreSQL', 'MySQL / TiDB Cloud', 'JWT', 'Supabase (Auth, RLS)'],
       },
       {
@@ -283,11 +283,11 @@ export const portfolioContent: Record<
         title: 'Tienda Coches — E-commerce y Showroom',
         badge: 'Fullstack • Producción',
         description:
-          'Plataforma e-commerce de vehículos con catálogo filtrable, autenticación de usuarios, carrito, pago seguro con Stripe y generación automática de facturas por correo.',
+          'Plataforma e-commerce de automóviles completa con catálogo filtrable, autenticación de usuario, carrito, pago seguro con Stripe y generación automática de facturas por correo electrónico.',
         highlights: [
           'Arquitectura Node.js y Astro SSR con base de datos relacional PostgreSQL y consultas parametrizadas',
           'Autenticación y gestión de perfil mediante Supabase',
-          'Pago con Stripe Checkout, facturación idempotente y correos automáticos con Brevo',
+          'Pago con Stripe Checkout, facturación idempotente y correos electrónicos automatizados con Brevo',
         ],
         stack: ['Node.js', 'Astro SSR', 'Tailwind CSS', 'PostgreSQL', 'Supabase', 'Stripe Checkout', 'Brevo', 'IA', 'Vercel'],
         liveUrl: 'https://tienda-coches.vercel.app',
@@ -297,25 +297,25 @@ export const portfolioContent: Record<
         title: 'Gestión de Nacimientos — Aplicación Interactiva',
         badge: 'Fullstack • React, Express 5 & Supabase',
         description:
-          'Aplicación web responsiva para la gestión y consulta de registros de nacimientos, con búsqueda rápida, filtros, exportación a PDF y API segura.',
+          'Aplicación web responsiva dedicada a la gestión y al seguimiento de los registros de nacimientos, con búsqueda instantánea, filtrado, exportación a PDF y API segura.',
         highlights: [
-          'Cliente React, Vite, Tailwind CSS 4, React Router, Lucide y generación de PDF con jsPDF',
+          'Cliente React, Vite, Tailwind CSS 4, React Router, Lucide y generación de documentos PDF con jsPDF',
           'API Node.js / Express 5 asegurada con validación Zod, Helmet y express-rate-limit',
-          'Datos y acceso mediante Supabase (PostgreSQL, Auth, RLS) con despliegue separado de cliente y API en Vercel',
+          'Datos y acceso gestionados mediante Supabase (PostgreSQL, Auth, RLS) con despliegue separado de cliente y API en Vercel',
         ],
         stack: ['React', 'Vite', 'Tailwind CSS 4', 'React Router', 'Lucide', 'jsPDF', 'Node.js', 'Express 5', 'Zod', 'Helmet', 'express-rate-limit', 'Supabase (PostgreSQL, Auth, RLS)', 'IA', 'Vercel'],
         liveUrl: 'https://nacimientos-app-u8ha.vercel.app/',
         repoUrl: 'https://github.com/cyrille514/nacimientos-app',
       },
       {
-        title: 'Venta de Billetes — Billetterie y Panel de Operador',
+        title: 'Venta de Billetes — Taquilla y Panel de Operador',
         badge: 'Fullstack • React, Express & MySQL',
         description:
-          'Aplicación fullstack de venta de billetes de tren y autobús con búsqueda de trayectos, flujo en varios pasos, impresión de billete, pagos con Stripe, webhooks y panel de operador con reembolsos.',
+          'Aplicación fullstack de reserva de billetes (tren y autobús) con búsqueda de trayectos, recorrido en varios pasos, impresión de billete, pagos con Stripe, webhooks y panel de operador con reembolsos.',
         highlights: [
-          'Frontend React 18 + Vite + Tailwind CSS con hook de negocio y API REST Node.js / Express por capas sobre MySQL / TiDB Cloud',
-          'Autenticación JWT, validación con esquemas, CORS multi-entorno y Stripe Checkout + webhooks con express.raw',
-          'KPIs de operador, gestión de reembolsos y despliegues separados de frontend y API en Vercel',
+          'Frontend React 18 + Vite + Tailwind CSS con hook de negocio centralizado y API REST Node.js / Express estructurada en capas sobre MySQL / TiDB Cloud',
+          'Autenticación JWT, validación de esquemas, CORS multi-entorno y Stripe Checkout + webhooks en express.raw',
+          'KPIs de operador, seguimiento de reembolsos y despliegue separado de frontend y API en Vercel',
         ],
         stack: ['React 18', 'Vite', 'Tailwind CSS', 'Node.js', 'Express', 'MySQL / TiDB Cloud', 'JWT', 'Stripe', 'IA', 'Vercel'],
         liveUrl: 'https://venta-de-billetes-web.vercel.app/',
