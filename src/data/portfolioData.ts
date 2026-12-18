@@ -71,7 +71,9 @@ export const portfolioContent: Record<
     role: 'Développeur Web Fullstack Junior',
     heroTitle: 'Je conçois des applications web complètes, fiables et responsives.',
     heroSubtitle:
-      'De l’interface utilisateur responsive jusqu’aux bases de données relationnelles, APIs REST, SSR et paiements en ligne. Je développe des solutions web structurées avec JavaScript (ES6+), TypeScript, React, Astro, Vite, Node.js, Express, PostgreSQL, MySQL / TiDB Cloud, Supabase et des workflows assistés par IA.',
+      '  De la création d’interfaces utilisateur à la mise en place de bases de données, d’API REST et de fonctionnalités de paiement, je conçois des solutions web structurées et fiables. J’utilise notamment JavaScript, TypeScript, React, Astro, Node.js, Express, PostgreSQL, MySQL et Supabase. J’utilise également des outils d’IA pour m’accompagner dans certaines étapes du développement pour gagner en efficacité.',
+      
+
     ctaProjects: 'Voir mes projets',
     ctaContact: 'Me contacter',
     nav: {
