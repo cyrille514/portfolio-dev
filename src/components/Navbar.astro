@@ -3,18 +3,10 @@ import type { Lang } from '../data/portfolioData';
 
 interface Props {
   lang: Lang;
-  nav: {
-    about: string;
-    projects: string;
-    skills: string;
-    contact: string;
-  };
+  nav: { about: string; projects: string; skills: string; contact: string };
 }
 
 const { lang, nav } = Astro.props;
-const homeHref = lang === 'es' ? '/es' : '/';
-const frHref = '/';
-const esHref = '/es';
 
 const links = [
   { href: '#projects', label: nav.projects },
@@ -24,68 +16,63 @@ const links = [
 ];
 ---
 
-<header class="sticky top-0 z-50 w-full border-b border-zinc-800/80 bg-zinc-950/95 text-zinc-100 backdrop-blur-md">
+<header class="sticky top-0 z-50 w-full border-b border-zinc-800/70 bg-gray-300 backdrop-blur-xl">
   <div class="mx-auto max-w-6xl px-3 sm:px-6 lg:px-8">
-    <!-- Ligne 1 : Marque + Liens (tablette paysage / desktop) + FR/ES -->
-    <div class="flex h-14 items-center justify-between gap-2 sm:h-16">
+    <div class="flex h-16 items-center justify-between gap-3">
       <a
-        href={homeHref}
-        class="shrink-0 text-base font-bold tracking-tight text-white transition-colors hover:text-indigo-300 sm:text-lg"
+        href={lang === 'fr' ? '/' : '/es'}
+        class="group flex shrink-0 items-center gap-2 text-sm font-bold tracking-tight text-black sm:text-base"
       >
-        Cyrille<span class="text-indigo-400">.dev</span>
+        <span>
+          Cyrille<span class="text-indigo-400">.dev</span>
+        </span>
       </a>
 
-      <nav aria-label="Navigation principale" class="hidden items-center gap-1 md:flex lg:gap-2">
+      <nav
+        aria-label="Primary"
+        class="hidden items-center text-sm font-medium text-black md:flex md:gap-6 lg:gap-8"
+      >
         {links.map((item) => (
-          <a
-            href={item.href}
-            class="whitespace-nowrap rounded-lg px-3 py-1.5 text-sm font-medium text-zinc-300 transition-colors hover:bg-zinc-900 hover:text-white"
-          >
+          <a href={item.href} class="whitespace-nowrap transition-colors hover:text-violet-500">
             {item.label}
           </a>
         ))}
       </nav>
 
-      <div
-        class="inline-flex shrink-0 items-center rounded-lg border border-zinc-800 bg-zinc-900 p-0.5 text-xs font-semibold"
-        role="group"
-        aria-label="Changer de langue"
-      >
+      <div class="flex shrink-0 items-center rounded-lg border border-zinc-800 bg-zinc-900/90 p-1 text-xs font-bold">
         <a
-          href={frHref}
+          href="/"
           aria-current={lang === 'fr' ? 'page' : undefined}
-          class:list={[
-            'rounded-md px-2.5 py-1 transition-colors',
+          class={`rounded-md px-2.5 py-1 transition-all ${
             lang === 'fr'
-              ? 'bg-indigo-600 text-white'
-              : 'text-zinc-300 hover:text-white',
-          ]}
+              ? 'bg-indigo-600 text-white shadow-sm'
+              : 'text-zinc-400 hover:text-white'
+          }`}
         >
           FR
         </a>
         <a
-          href={esHref}
+          href="/es"
           aria-current={lang === 'es' ? 'page' : undefined}
-          class:list={[
-            'rounded-md px-2.5 py-1 transition-colors',
+          class={`rounded-md px-2.5 py-1 transition-all ${
             lang === 'es'
-              ? 'bg-indigo-600 text-white'
-              : 'text-zinc-300 hover:text-white',
-          ]}
+              ? 'bg-indigo-600 text-white shadow-sm'
+              : 'text-zinc-400 hover:text-white'
+          }`}
         >
           ES
         </a>
       </div>
     </div>
 
-    <!-- Ligne 2 : Tous les boutons visibles sur mobile et tablette étroite (< md) -->
-    <nav aria-label="Sections mobiles" class="border-t border-zinc-800/70 py-2 md:hidden">
+    <!-- Navigation toujours visible sur mobile et tablette étroite (< md) -->
+    <nav aria-label="Mobile sections" class="border-t border-zinc-400/70 py-2 md:hidden">
       <ul class="grid grid-cols-4 gap-1.5 text-center">
         {links.map((item) => (
           <li class="min-w-0">
             <a
               href={item.href}
-              class="block truncate rounded-md border border-zinc-800 bg-zinc-900/90 px-1.5 py-1.5 text-[11px] font-medium text-zinc-200 transition-colors hover:border-indigo-500/50 hover:text-white"
+              class="block truncate rounded-md border border-zinc-400/80 bg-gray-200/90 px-1.5 py-1.5 text-[11px] font-semibold text-black transition-colors hover:border-violet-500 hover:text-violet-600"
             >
               {item.label}
             </a>
