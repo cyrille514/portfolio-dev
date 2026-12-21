@@ -1,4 +1,5 @@
 ---
+import '../styles/global.css';
 import Navbar from '../components/Navbar.astro';
 import { portfolioContent, type Lang } from '../data/portfolioData';
 
@@ -31,7 +32,7 @@ const t = portfolioContent[lang];
       <slot />
     </main>
 
-    <footer class="border-t border-zinc-800/80 bg-zinc-950/80 py-8 text-xs text-zinc-500">
+    <footer class="border-t border-zinc-800/80 bg-zinc-950/90 py-8 text-xs text-zinc-400">
       <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-3 px-4 sm:flex-row sm:px-6 lg:px-8">
         <p>© {new Date().getFullYear()} Cyrille Nyami — {t.role}</p>
         <div class="flex items-center gap-4">
@@ -39,13 +40,13 @@ const t = portfolioContent[lang];
             href="https://github.com/cyrille514"
             target="_blank"
             rel="noopener noreferrer"
-            class="transition-colors hover:text-zinc-200"
+            class="transition-colors hover:text-white"
           >
             GitHub
           </a>
           <a
             href="mailto:cyrillenyamitchamba67@gmail.com"
-            class="transition-colors hover:text-zinc-200"
+            class="transition-colors hover:text-white"
           >
             Email
           </a>
