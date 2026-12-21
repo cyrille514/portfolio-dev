@@ -144,54 +144,54 @@ const contactEmail = 'cyrillenyamitchamba67@gmail.com';
         <p class="text-sm leading-relaxed text-zinc-300">{t.sections.contactText}</p>
       </div>
 
-      <form id="contact-form-es" class="mt-6 space-y-4">
+      <form id="contact-form-es" action="https://api.web3forms.com/submit" method="POST" class="mt-6 space-y-4">
+        <!-- AQUÍ : reemplaza TA_CLE_WEB3FORMS por tu clave de Web3Forms -->
+        <input type="hidden" name="access_key" value="d3a7b4c5-ef5e-4458-a371-7dd77ae0a3df" />
+        <input type="hidden" name="subject" value="Portfolio ES — Nuevo mensaje" />
+        <input type="hidden" name="from_name" value="Portfolio Cyrille.dev" />
+        <input type="checkbox" name="botcheck" class="hidden" style="display:none" />
+
         <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
           <div class="min-w-0 space-y-1.5">
-            <label for="name-es" class="block text-xs font-medium text-zinc-300">
-              {t.form.nameLabel}
-            </label>
+            <label for="name-es" class="block text-xs font-medium text-zinc-300">{t.form.nameLabel}</label>
             <input
               id="name-es"
               name="name"
               type="text"
               required
               placeholder={t.form.namePlaceholder}
-              class="w-full min-w-0 rounded-lg border border-zinc-800 bg-zinc-950 px-3.5 py-2.5 text-sm text-white placeholder-zinc-500 outline-none transition-colors focus:border-indigo-500"
+              class="w-full min-w-0 rounded-lg border border-zinc-800 bg-zinc-950 px-3.5 py-2.5 text-sm text-white placeholder-zinc-500 outline-none focus:border-indigo-500"
             />
           </div>
           <div class="min-w-0 space-y-1.5">
-            <label for="email-es" class="block text-xs font-medium text-zinc-300">
-              {t.form.emailLabel}
-            </label>
+            <label for="email-es" class="block text-xs font-medium text-zinc-300">{t.form.emailLabel}</label>
             <input
               id="email-es"
               name="email"
               type="email"
               required
               placeholder={t.form.emailPlaceholder}
-              class="w-full min-w-0 rounded-lg border border-zinc-800 bg-zinc-950 px-3.5 py-2.5 text-sm text-white placeholder-zinc-500 outline-none transition-colors focus:border-indigo-500"
+              class="w-full min-w-0 rounded-lg border border-zinc-800 bg-zinc-950 px-3.5 py-2.5 text-sm text-white placeholder-zinc-500 outline-none focus:border-indigo-500"
             />
           </div>
         </div>
 
         <div class="min-w-0 space-y-1.5">
-          <label for="message-es" class="block text-xs font-medium text-zinc-300">
-            {t.form.messageLabel}
-          </label>
+          <label for="message-es" class="block text-xs font-medium text-zinc-300">{t.form.messageLabel}</label>
           <textarea
             id="message-es"
             name="message"
             rows="4"
             required
             placeholder={t.form.messagePlaceholder}
-            class="w-full min-w-0 rounded-lg border border-zinc-800 bg-zinc-950 px-3.5 py-2.5 text-sm text-white placeholder-zinc-500 outline-none transition-colors focus:border-indigo-500"
+            class="w-full min-w-0 rounded-lg border border-zinc-800 bg-zinc-950 px-3.5 py-2.5 text-sm text-white placeholder-zinc-500 outline-none focus:border-indigo-500"
           ></textarea>
         </div>
 
         <div class="flex flex-col gap-3 pt-1 sm:flex-row sm:items-center sm:justify-between">
           <button
             type="submit"
-            class="inline-flex w-full items-center justify-center rounded-lg bg-indigo-600 px-5 py-2.5 text-xs font-semibold text-white transition-colors hover:bg-indigo-500 sm:w-auto"
+            class="inline-flex w-full shrink-0 whitespace-nowrap items-center justify-center rounded-lg bg-indigo-600 px-5 py-2.5 text-xs font-semibold text-white transition-colors hover:bg-indigo-500 disabled:opacity-60 sm:w-auto"
           >
             {t.form.submitButton}
           </button>
@@ -201,23 +201,39 @@ const contactEmail = 'cyrillenyamitchamba67@gmail.com';
     </div>
   </section>
 
-  <script define:vars={{ sentNotice: t.form.sentNotice, contactEmail }}>
+  <script>
     const form = document.getElementById('contact-form-es');
     const statusEl = document.getElementById('form-status-es');
     if (form instanceof HTMLFormElement && statusEl) {
-      form.addEventListener('submit', (event) => {
+      form.addEventListener('submit', async (event) => {
         event.preventDefault();
-        const data = new FormData(form);
-        const name = String(data.get('name') ?? '').trim();
-        const email = String(data.get('email') ?? '').trim();
-        const message = String(data.get('message') ?? '').trim();
-        const subject = encodeURIComponent(`Portafolio — ${name}`);
-        const body = encodeURIComponent(`Nombre: ${name}\nCorreo electrónico: ${email}\n\n${message}`);
-        statusEl.textContent = sentNotice;
-        form.reset();
-        window.location.href = `mailto:${contactEmail}?subject=${subject}&body=${body}`;
+        const btn = form.querySelector('button[type="submit"]');
+        if (btn instanceof HTMLButtonElement) btn.disabled = true;
+        statusEl.textContent = 'Enviando...';
+        statusEl.className = 'text-xs text-zinc-400';
+
+        try {
+          const res = await fetch(form.action, {
+            method: 'POST',
+            body: new FormData(form),
+            headers: { Accept: 'application/json' },
+          });
+          const data = await res.json();
+          if (res.ok && data.success) {
+            statusEl.textContent = 'Mensaje enviado a cyrillenyamitchamba67@gmail.com.';
+            statusEl.className = 'text-xs text-emerald-400';
+            form.reset();
+          } else {
+            statusEl.textContent = 'Error al enviar.';
+            statusEl.className = 'text-xs text-rose-400';
+          }
+        } catch {
+          statusEl.textContent = 'Error de red, inténtalo de nuevo.';
+          statusEl.className = 'text-xs text-rose-400';
+        } finally {
+          if (btn instanceof HTMLButtonElement) btn.disabled = false;
+        }
       });
     }
   </script>
 </BaseLayout>
-
