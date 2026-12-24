@@ -10,15 +10,15 @@ const contactEmail = 'cyrillenyamitchamba67@gmail.com';
 <BaseLayout lang="fr">
   <!-- Hero -->
   <section class="min-w-0 space-y-5 pb-16 sm:pb-20">
-    <div class="inline-flex items-center gap-2 rounded-full border border-gray-400 bg-violet-400 px-3.5 py-1 text-xs font-bold text-black">
+    <div class="inline-flex items-center rounded-full border border-indigo-400/30 bg-indigo-500/15 px-3.5 py-1 text-xs font-semibold text-indigo-200">
       <span>{t.role}</span>
     </div>
 
-    <h1 class="max-w-3xl break-words text-xl font-bold leading-snug tracking-tight text-white sm:text-4xl lg:text-5xl">
+    <h1 class="max-w-3xl break-words text-2xl font-bold leading-snug tracking-tight text-white sm:text-4xl lg:text-5xl">
       {t.heroTitle}
     </h1>
 
-    <p class="max-w-2xl break-words text-sm leading-relaxed text-violet-500 sm:text-base">
+    <p class="max-w-2xl break-words text-sm leading-relaxed text-zinc-300 sm:text-base">
       {t.heroSubtitle}
     </p>
 
@@ -31,7 +31,7 @@ const contactEmail = 'cyrillenyamitchamba67@gmail.com';
       </a>
       <a
         href="#contact"
-        class="inline-flex w-full items-center justify-center rounded-lg border border-zinc-700 bg-indigo-600 px-6 py-3 text-sm font-semibold text-white transition-colors hover:border-zinc-500 hover:bg-zinc-800 sm:w-auto sm:py-2.5"
+        class="inline-flex w-full items-center justify-center rounded-lg border border-zinc-700 bg-zinc-900 px-6 py-3 text-sm font-semibold text-zinc-100 transition-colors hover:border-zinc-500 hover:bg-zinc-800 sm:w-auto sm:py-2.5"
       >
         {t.ctaContact}
       </a>
@@ -41,10 +41,10 @@ const contactEmail = 'cyrillenyamitchamba67@gmail.com';
   <!-- Projets -->
   <section id="projects" class="min-w-0 scroll-mt-28 space-y-8 border-t border-zinc-800/80 py-14 sm:scroll-mt-24 sm:py-16">
     <div class="min-w-0 space-y-1.5">
-      <h2 class="text-2xl font-bold tracking-tight text-green-500 sm:text-2xl">
+      <h2 class="text-2xl font-bold tracking-tight text-white sm:text-3xl">
         {t.sections.projectsTitle}
       </h2>
-      <p class="text-sm text-white sm:text-base">
+      <p class="text-sm text-zinc-400 sm:text-base">
         {t.sections.projectsSubtitle}
       </p>
     </div>
@@ -57,24 +57,24 @@ const contactEmail = 'cyrillenyamitchamba67@gmail.com';
 
     <!-- Tableau récapitulatif -->
     <div class="min-w-0 space-y-3 pt-4">
-      <h3 class="text-xs font-semibold uppercase tracking-wider text-white">
+      <h3 class="text-xs font-semibold uppercase tracking-wider text-zinc-400">
         {t.sections.matrixTitle}
       </h3>
-      <div class="w-full overflow-x-auto rounded-2xl border border-gray-200 bg-violet-500">
+      <div class="w-full overflow-x-auto rounded-2xl border border-zinc-800/80 bg-zinc-900/55">
         <table class="w-full min-w-[540px] border-collapse text-left text-sm">
           <thead>
-            <tr class="border-b border-gray-200 bg-zinc-900/90 text-xs font-bold uppercase tracking-wider text-white">
+            <tr class="border-b border-zinc-800/80 bg-zinc-900/90 text-xs font-bold uppercase tracking-wider text-zinc-300">
               <th class="whitespace-nowrap px-5 py-3.5">{t.sections.matrixHeaders.project}</th>
               <th class="whitespace-nowrap px-5 py-3.5">{t.sections.matrixHeaders.type}</th>
               <th class="px-5 py-3.5">{t.sections.matrixHeaders.stack}</th>
               <th class="whitespace-nowrap px-5 py-3.5">{t.sections.matrixHeaders.status}</th>
             </tr>
           </thead>
-          <tbody class="divide-y divide-zinc-800/70 text-white">
+          <tbody class="divide-y divide-zinc-800/70 text-zinc-200">
             {t.projectMatrix.map((row) => (
               <tr class="transition-colors hover:bg-zinc-900/70">
-                <td class="whitespace-nowrap px-5 py-4 font-bold text-white">{row.project}</td>
-                <td class="whitespace-nowrap px-5 py-4 text-zinc-400">{row.type}</td>
+                <td class="whitespace-nowrap px-5 py-4 font-semibold text-white">{row.project}</td>
+                <td class="whitespace-nowrap px-5 py-4 text-zinc-300">{row.type}</td>
                 <td class="px-5 py-4 text-zinc-300">{row.stackSummary}</td>
                 <td class="whitespace-nowrap px-5 py-4">
                   <span class="inline-flex items-center rounded-full border border-emerald-500/30 bg-emerald-500/10 px-2.5 py-0.5 text-xs font-medium text-emerald-300">
@@ -90,13 +90,13 @@ const contactEmail = 'cyrillenyamitchamba67@gmail.com';
   </section>
 
   <!-- Compétences -->
-  <section id="skills" class="min-w-0 scroll-mt-28 space-y-8 border-t border- py-14 sm:scroll-mt-24 sm:py-16">
+  <section id="skills" class="min-w-0 scroll-mt-28 space-y-8 border-t border-zinc-800/80 py-14 sm:scroll-mt-24 sm:py-16">
     <h2 class="text-2xl font-bold tracking-tight text-white sm:text-3xl">
       {t.sections.skillsTitle}
     </h2>
     <div class="grid min-w-0 grid-cols-1 gap-6 md:grid-cols-3">
       {t.skills.map((group) => (
-        <div class="min-w-0 rounded-2xl border border-gray-200 bg-zinc-900/55 p-6 transition-colors hover:border-indigo-500/40">
+        <div class="min-w-0 rounded-2xl border border-zinc-800/80 bg-zinc-900/55 p-6 transition-colors hover:border-indigo-500/40">
           <h3 class="text-sm font-semibold text-white">{group.category}</h3>
           <div class="mt-4 flex flex-wrap gap-2">
             {group.items.map((skill) => (
@@ -111,12 +111,12 @@ const contactEmail = 'cyrillenyamitchamba67@gmail.com';
   </section>
 
   <!-- À propos & Contact -->
-  <section id="about" class="grid min-w-0 scroll-mt-28 grid-cols-1 gap-8 border-t border-gray-200 py-14 sm:scroll-mt-24 sm:py-16 lg:grid-cols-12 lg:gap-10">
+  <section id="about" class="grid min-w-0 scroll-mt-28 grid-cols-1 gap-8 border-t border-zinc-800/80 py-14 sm:scroll-mt-24 sm:py-16 lg:grid-cols-12 lg:gap-10">
     <div class="min-w-0 space-y-4 lg:col-span-5">
       <h2 class="text-2xl font-bold tracking-tight text-white sm:text-3xl">
         {t.sections.aboutTitle}
       </h2>
-      <p class="break-words text-sm leading-relaxed text-white sm:text-base">
+      <p class="break-words text-sm leading-relaxed text-zinc-300 sm:text-base">
         {t.sections.aboutText}
       </p>
       <div class="flex flex-col gap-2.5 pt-2 sm:flex-row sm:flex-wrap">
@@ -130,21 +130,20 @@ const contactEmail = 'cyrillenyamitchamba67@gmail.com';
           href="https://github.com/cyrille514"
           target="_blank"
           rel="noopener noreferrer"
-          class="inline-flex items-center justify-center rounded-lg border border-gray-200 bg-violet-500 px-4 py-2.5 text-xs font-semibold text-zinc-100 transition-colors hover:border-zinc-500 hover:bg-zinc-800"
+          class="inline-flex items-center justify-center rounded-lg border border-zinc-700 bg-zinc-900 px-4 py-2.5 text-xs font-semibold text-zinc-100 transition-colors hover:border-zinc-500 hover:bg-zinc-800"
         >
           GitHub
         </a>
       </div>
     </div>
 
-    <div id="contact" class="min-w-0 scroll-mt-28 rounded-2xl border border-gray-200 bg-violet-500 p-6 sm:scroll-mt-24 sm:p-7 lg:col-span-7">
+    <div id="contact" class="min-w-0 scroll-mt-28 rounded-2xl border border-zinc-800/80 bg-zinc-900/55 p-6 sm:scroll-mt-24 sm:p-7 lg:col-span-7">
       <div class="space-y-1.5">
         <h2 class="text-xl font-bold tracking-tight text-white">{t.sections.contactTitle}</h2>
-        <p class="text-sm leading-relaxed text-white">{t.sections.contactText}</p>
+        <p class="text-sm leading-relaxed text-zinc-400">{t.sections.contactText}</p>
       </div>
 
       <form id="contact-form-fr" action="https://api.web3forms.com/submit" method="POST" class="mt-6 space-y-4">
-        <!-- ICI : remplace TA_CLE_WEB3FORMS par ta clé Web3Forms -->
         <input type="hidden" name="access_key" value="d3a7b4c5-ef5e-4458-a371-7dd77ae0a3df" />
         <input type="hidden" name="subject" value="Portfolio FR — Nouveau message" />
         <input type="hidden" name="from_name" value="Portfolio Cyrille.dev" />
@@ -159,7 +158,7 @@ const contactEmail = 'cyrillenyamitchamba67@gmail.com';
               type="text"
               required
               placeholder={t.form.namePlaceholder}
-              class="w-full min-w-0 rounded-lg border border-zinc-800 bg-zinc-950 px-3.5 py-2.5 text-sm text-white placeholder-zinc-500 outline-none focus:border-indigo-500"
+              class="w-full min-w-0 rounded-lg border border-zinc-700 bg-zinc-950 px-3.5 py-2.5 text-sm text-white placeholder-zinc-500 outline-none focus:border-indigo-500"
             />
           </div>
           <div class="min-w-0 space-y-1.5">
@@ -170,7 +169,7 @@ const contactEmail = 'cyrillenyamitchamba67@gmail.com';
               type="email"
               required
               placeholder={t.form.emailPlaceholder}
-              class="w-full min-w-0 rounded-lg border border-zinc-800 bg-zinc-950 px-3.5 py-2.5 text-sm text-white placeholder-zinc-500 outline-none focus:border-indigo-500"
+              class="w-full min-w-0 rounded-lg border border-zinc-700 bg-zinc-950 px-3.5 py-2.5 text-sm text-white placeholder-zinc-500 outline-none focus:border-indigo-500"
             />
           </div>
         </div>
@@ -183,7 +182,7 @@ const contactEmail = 'cyrillenyamitchamba67@gmail.com';
             rows="4"
             required
             placeholder={t.form.messagePlaceholder}
-            class="w-full min-w-0 rounded-lg border border-zinc-800 bg-zinc-950 px-3.5 py-2.5 text-sm text-white placeholder-zinc-500 outline-none focus:border-indigo-500"
+            class="w-full min-w-0 rounded-lg border border-zinc-700 bg-zinc-950 px-3.5 py-2.5 text-sm text-white placeholder-zinc-500 outline-none focus:border-indigo-500"
           ></textarea>
         </div>
 
