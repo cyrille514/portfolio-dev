@@ -31,7 +31,7 @@ const contactEmail = 'cyrillenyamitchamba67@gmail.com';
       </a>
       <a
         href="#contact"
-        class="inline-flex w-full items-center justify-center rounded-lg border border-zinc-700 bg-indigo-600 px-6 py-3 text-sm font-semibold text-white transition-colors hover:border-zinc-500 hover:bg-zinc-800 sm:w-auto sm:py-2.5"
+        class="inline-flex w-full items-center justify-center rounded-lg border border-gray-200 bg-indigo-600 px-6 py-3 text-sm font-semibold text-white transition-colors hover:border-zinc-500 hover:bg-zinc-800 sm:w-auto sm:py-2.5"
       >
         {t.ctaContact}
       </a>
@@ -39,7 +39,7 @@ const contactEmail = 'cyrillenyamitchamba67@gmail.com';
   </section>
 
   <!-- Projets -->
-  <section id="projects" class="min-w-0 scroll-mt-28 space-y-8 border-t border-zinc-800/80 py-14 sm:scroll-mt-24 sm:py-16">
+  <section id="projects" class="min-w-0 scroll-mt-28 space-y-8 border-t border-gray-200 py-14 sm:scroll-mt-24 sm:py-16">
     <div class="min-w-0 space-y-1.5">
       <h2 class="text-2xl font-bold tracking-tight text-green-500 sm:text-2xl">
         {t.sections.projectsTitle}
@@ -74,8 +74,8 @@ const contactEmail = 'cyrillenyamitchamba67@gmail.com';
             {t.projectMatrix.map((row) => (
               <tr class="transition-colors hover:bg-zinc-900/70">
                 <td class="whitespace-nowrap px-5 py-4 font-bold text-white">{row.project}</td>
-                <td class="whitespace-nowrap px-5 py-4 text-zinc-400">{row.type}</td>
-                <td class="px-5 py-4 text-zinc-300">{row.stackSummary}</td>
+                <td class="whitespace-nowrap px-5 py-4 text-white">{row.type}</td>
+                <td class="px-5 py-4 text-white">{row.stackSummary}</td>
                 <td class="whitespace-nowrap px-5 py-4">
                   <span class="inline-flex items-center rounded-full border border-emerald-500/30 bg-emerald-500/10 px-2.5 py-0.5 text-xs font-medium text-emerald-300">
                     {row.status}
@@ -90,7 +90,7 @@ const contactEmail = 'cyrillenyamitchamba67@gmail.com';
   </section>
 
   <!-- Compétences -->
-  <section id="skills" class="min-w-0 scroll-mt-28 space-y-8 border-t border- py-14 sm:scroll-mt-24 sm:py-16">
+  <section id="skills" class="min-w-0 scroll-mt-28 space-y-8 border-t border-gray-200 py-14 sm:scroll-mt-24 sm:py-16">
     <h2 class="text-2xl font-bold tracking-tight text-white sm:text-3xl">
       {t.sections.skillsTitle}
     </h2>
@@ -100,7 +100,7 @@ const contactEmail = 'cyrillenyamitchamba67@gmail.com';
           <h3 class="text-sm font-semibold text-white">{group.category}</h3>
           <div class="mt-4 flex flex-wrap gap-2">
             {group.items.map((skill) => (
-              <span class="rounded-md border border-zinc-800 bg-zinc-950 px-2.5 py-1 text-xs font-medium text-zinc-300">
+              <span class="rounded-md border border-zinc-800 bg-zinc-950 px-2.5 py-1 text-xs font-medium text-white">
                 {skill}
               </span>
             ))}
@@ -130,14 +130,14 @@ const contactEmail = 'cyrillenyamitchamba67@gmail.com';
           href="https://github.com/cyrille514"
           target="_blank"
           rel="noopener noreferrer"
-          class="inline-flex items-center justify-center rounded-lg border border-gray-200 bg-violet-500 px-4 py-2.5 text-xs font-semibold text-zinc-100 transition-colors hover:border-zinc-500 hover:bg-zinc-800"
+          class="inline-flex items-center justify-center rounded-lg border border-gray-200 bg-zinc-800 px-4 py-2.5 text-xs font-semibold text-zinc-100 transition-colors hover:border-zinc-500 hover:bg-zinc-800"
         >
           GitHub
         </a>
       </div>
     </div>
 
-    <div id="contact" class="min-w-0 scroll-mt-28 rounded-2xl border border-gray-200 bg-violet-500 p-6 sm:scroll-mt-24 sm:p-7 lg:col-span-7">
+    <div id="contact" class="min-w-0 scroll-mt-28 rounded-2xl border border-gray-200 bg-zinc-800 p-6 sm:scroll-mt-24 sm:p-7 lg:col-span-7">
       <div class="space-y-1.5">
         <h2 class="text-xl font-bold tracking-tight text-white">{t.sections.contactTitle}</h2>
         <p class="text-sm leading-relaxed text-white">{t.sections.contactText}</p>
@@ -159,7 +159,7 @@ const contactEmail = 'cyrillenyamitchamba67@gmail.com';
               type="text"
               required
               placeholder={t.form.namePlaceholder}
-              class="w-full min-w-0 rounded-lg border border-zinc-800 bg-zinc-950 px-3.5 py-2.5 text-sm text-white placeholder-zinc-500 outline-none focus:border-indigo-500"
+              class="w-full min-w-0 rounded-lg border border-gray-200 bg-zinc-950 px-3.5 py-2.5 text-sm text-white placeholder-zinc-500 outline-none focus:border-indigo-500"
             />
           </div>
           <div class="min-w-0 space-y-1.5">
@@ -170,7 +170,7 @@ const contactEmail = 'cyrillenyamitchamba67@gmail.com';
               type="email"
               required
               placeholder={t.form.emailPlaceholder}
-              class="w-full min-w-0 rounded-lg border border-zinc-800 bg-zinc-950 px-3.5 py-2.5 text-sm text-white placeholder-zinc-500 outline-none focus:border-indigo-500"
+              class="w-full min-w-0 rounded-lg border border-gray-200 bg-zinc-950 px-3.5 py-2.5 text-sm text-white placeholder-zinc-500 outline-none focus:border-indigo-500"
             />
           </div>
         </div>
@@ -183,7 +183,7 @@ const contactEmail = 'cyrillenyamitchamba67@gmail.com';
             rows="4"
             required
             placeholder={t.form.messagePlaceholder}
-            class="w-full min-w-0 rounded-lg border border-zinc-800 bg-zinc-950 px-3.5 py-2.5 text-sm text-white placeholder-zinc-500 outline-none focus:border-indigo-500"
+            class="w-full min-w-0 rounded-lg border border-gray-200 bg-zinc-950 px-3.5 py-2.5 text-sm text-white placeholder-zinc-500 outline-none focus:border-indigo-500"
           ></textarea>
         </div>
 
@@ -194,7 +194,7 @@ const contactEmail = 'cyrillenyamitchamba67@gmail.com';
           >
             {t.form.submitButton}
           </button>
-          <p id="form-status-fr" role="status" aria-live="polite" class="text-xs text-zinc-400"></p>
+          <p id="form-status-fr" role="status" aria-live="polite" class="text-xs text-white"></p>
         </div>
       </form>
     </div>
@@ -209,7 +209,7 @@ const contactEmail = 'cyrillenyamitchamba67@gmail.com';
         const btn = form.querySelector('button[type="submit"]');
         if (btn instanceof HTMLButtonElement) btn.disabled = true;
         statusEl.textContent = 'Envoi en cours...';
-        statusEl.className = 'text-xs text-zinc-400';
+        statusEl.className = 'text-xs text-white';
 
         try {
           const res = await fetch(form.action, {
